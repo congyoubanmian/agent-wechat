@@ -1,5 +1,11 @@
 # @agent-wechat/client-ui
 
+## 0.12.1
+
+### Patch Changes
+
+- [#901](https://github.com/thisnick/agent-wechat/pull/901) [`2d013c9`](https://github.com/thisnick/agent-wechat/commit/2d013c9714de9324d208178e29c2dd37ae180f3d) Thanks [@thisnick](https://github.com/thisnick)! - Client UI: let clicking the other person's avatar on incoming direct-message bubbles open their contact card, matching group chat avatar behavior (excluding system threads such as `filehelper` and own outgoing messages).
+
 ## 0.12.0
 
 ### Minor Changes
